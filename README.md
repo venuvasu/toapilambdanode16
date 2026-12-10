@@ -26,7 +26,7 @@ A production-ready, serverless Todo API built with AWS Lambda and Node.js 16. Th
 
 ### Prerequisites
 
-- Node.js 16 or higher
+- Node.js 24 or higher
 - AWS CLI configured
 - AWS SAM CLI installed
 
